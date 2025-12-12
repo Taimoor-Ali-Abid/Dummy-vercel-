@@ -1,4 +1,15 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+This is a [**React Native**](https://reactnative.dev) gaming platform app with Web and PWA support, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+
+## Features
+
+- 🏠 Home Screen with game categories and promotional banners
+- 💼 Wallet Screen for managing balance and adding funds
+- 💵 Cashout Screen for redeeming balance
+- 👤 Profile Screen with user settings
+- 🕐 History Screen for transaction history
+- 🌐 React Native Web support
+- 📱 Progressive Web App (PWA) support
+- 🚀 Vercel deployment ready
 
 # Getting Started
 
@@ -62,16 +73,58 @@ If everything is set up correctly, you should see your new app running in the An
 
 This is one way to run your app — you can also build it directly from Android Studio or Xcode.
 
-## Step 3: Modify your app
+## Step 3: Run on Web
+
+To run the app on web with PWA support:
+
+```sh
+# Install dependencies first
+npm install
+
+# Run web development server
+npm run web
+```
+
+The app will be available at `http://localhost:3000`
+
+## Step 4: Build for Production (Web)
+
+To build the web version for production:
+
+```sh
+npm run build:web
+```
+
+The built files will be in the `web-build` directory.
+
+## Step 5: Deploy to Vercel
+
+1. Push your code to GitHub
+2. Import your repository in Vercel
+3. Vercel will automatically detect the `vercel.json` configuration
+4. The app will be built and deployed automatically
+
+Or use Vercel CLI:
+
+```sh
+# Install Vercel CLI
+npm i -g vercel
+
+# Deploy
+vercel
+```
+
+## Step 6: Modify your app
 
 Now that you have successfully run the app, let's make changes!
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
+Open `App.tsx` or any screen in `src/screens/` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
 
 When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
 
 - **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
 - **iOS**: Press <kbd>R</kbd> in iOS Simulator.
+- **Web**: Refresh the browser
 
 ## Congratulations! :tada:
 
